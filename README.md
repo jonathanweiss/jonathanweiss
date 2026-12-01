@@ -19,4 +19,4 @@ I write about how teams work together, architecture, and where our industry is g
 
 #### Elsewhere
 
-[Blog](https://jonathanweiss.net/) · [About](https://jonathanweiss.net/about.html) · [LinkedIn](https://www.linkedin.com/in/jonathanfweiss/) · [X](https://x.com/jonathan_weiss) · [RSS](https://jonathanweiss.net/feed.xml)
+[Blog](https://jonathanweiss.net/) · [About](https://jonathanweiss.net/about.html) · [LinkedIn](https://www.linkedin.com/in/jonathanfweiss/) · [Bluesky](https://bsky.app/profile/jonathanweiss.net) · [X](https://x.com/jonathan_weiss) · [RSS](https://jonathanweiss.net/feed.xml)
